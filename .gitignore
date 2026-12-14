@@ -1,0 +1,13 @@
+# Claude Code (never published)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Dependencies and builds
+node_modules/
+vendor/
+build/
+
+# Environment and OS files
+.env
+.DS_Store
